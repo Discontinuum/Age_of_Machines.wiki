@@ -8,7 +8,7 @@ Since ancient times there have been two races of people on the Great Continent. 
 
 For the northerners, the basis of life was struggle and progress; for the southerners, tradition and sorcery. 
 
-For a long time these opposing values did not clash. The kingdoms of the North and South were too far apart to deal with local issues. But time passed, and people evolved. By around 1600, the strongest of the northern kingdoms had grown into an Empire with densely populated cities, industry, and powerful armies and fleets. At the same time, the southern kingdoms finished their unification into the All-Desert Kingdom, which, with the resources of the entire black race, was as powerful as the Empires.
+For a long time these opposing values did not clash. The kingdoms of the North and South were too far apart and deal with local issues. But time passed, and people evolved. By around 1600, the strongest of the northern kingdoms had grown into an Empire with densely populated cities, industry, and powerful armies and fleets. At the same time, the southern kingdoms finished their unification into the All-Desert Kingdom, which, with the resources of the entire black race, was as powerful as the Empires.
 
 Both the Empires and the Kingdom began to spread their influence over the world and take over previously untouched lands. Thus began the Age of Empires.
 
