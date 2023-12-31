@@ -8,35 +8,35 @@ Since ancient times there have been two races of people on the Great Continent. 
 
 For the northerners, the basis of life was struggle and progress; for the southerners, tradition and sorcery. 
 
-For a long time these opposing values did not clash. The kingdoms of the North and South were too far apart and deal with local issues. But time passed, and people evolved. By around 1600, the strongest of the northern kingdoms had grown into an Empire with densely populated cities, industry, and powerful armies and fleets. At the same time, the southern kingdoms finished their unification into the All-Desert Kingdom, which, with the resources of the entire black race, was as powerful as the Empires.
+For a long time these opposing values did not clash. The kingdoms of the North and South were too far apart and deal with local issues. But time passed, and people evolved. By around 1600, the strongest of the northern kingdoms had grown into an Empires with densely populated cities, industry, and powerful armies and fleets. At the same time, the southern kingdoms finished their unification into the All-Desert Tsardom, which, with the resources of the entire south race, was as powerful as the Empires.
 
-Both the Empires and the Kingdom began to spread their influence over the world and take over previously untouched lands. Thus began the Age of Empires.
+Both the Empires and the Tsardom began to spread their influence over the world and take over previously untouched lands. Thus began the Age of Empires.
 
 ## Age of Empires
 
-Thanks to centuries of competition, the Northmen possessed more advanced weapons, but their lack of unity prevented them from subjugating all of Irdia. At the same time, the All-Desert Kingdom, though more technologically backward, knew no infighting, and guided by the ancient philosophical principle of "divide and conquer", skillfully used the Emperors' strife to force their armies out of disputed territories. For several centuries, a balance of power was established in Irdia.
+Thanks to centuries of competition, the Northmen possessed more advanced weapons, but their lack of unity prevented them from subjugating all of Irdia. At the same time, the All-Desert Tsardom, though more technologically backward, knew no infighting, and guided by the ancient philosophical principle of "divide and conquer", skillfully used the Emperors' strife to force their armies out of disputed territories. For several centuries, a balance of power was established in Irdia.
 
-It was broken by four Emperors who, after an embarrassing defeat, conspired to destroy the Kingdom and divide its lands among themselves. Around 1800, the armies of the four empires crossed the northern border of the Kingdom and moved on its capital. The southerners threw all their forces, but could not stop them: a volley of tens of thousands of musketeers scattered the defenders of the south, and bombs, grenades and buckshot wiped the cities in the dust. Emperors surrounded the capital of the Kingdom and, without even waiting for its fall, began to develop a treaty on the postwar division of the world. 
+It was broken by four Emperors who, after an embarrassing defeat, conspired to destroy the Tsardom and divide its lands among themselves. Around 1800, the armies of the four empires crossed the northern border of the Tsardom and moved on its capital. The southerners threw all their forces, but could not stop them: a volley of tens of thousands of musketeers scattered the defenders of the south, and bombs, grenades and buckshot wiped the cities in the dust. Emperors surrounded the capital of the Tsardom and, without even waiting for its fall, began to develop a treaty on the postwar division of the world. 
 
-The situation of the southerners was critical. The king ordered the court sorcerers to use the last resort - forbidden scrolls, which sorcerers of ancient times strictly forbade to use because of their great danger. The sorcerers realized that the Imperials, who despised magic, would not spare them, so they broke the ban. 
+The situation of the southerners was critical. The tsar ordered the court sorcerers to use the last resort - forbidden scrolls, which sorcerers of ancient times strictly forbade to use because of their great danger. The sorcerers realized that the Imperials, who despised magic, would not spare them, so they broke the ban. 
 
-As soon as they read the incantation, the abyss opened up; the royal palace turned into an alien gate through which thousands of demons entered Irdia. The sages of antiquity were right: the demons did not obey either the king or the sorcerers, and slaughtered the palace, then the city, then took on the imperial armies. 
+As soon as they read the incantation, the abyss opened up; the royal palace turned into an alien gate through which thousands of demons entered Irdia. The sages of antiquity were right: the demons did not obey either the tsar or the sorcerers, and slaughtered the palace, then the city, then took on the imperial armies. 
 
 The soldiers of the Northerners were shocked to meet a new fierce enemy. Demons did not know pain, were not afraid of volleys, and most importantly - their gaze made a man frozen with terror and turned him into easy prey for their blades, claws and fangs. Thousands of soldiers ran north in panic, abandoning weapons, artillery, and even the wounded. 
 
-All the while, the Gate was spewing out new hordes of demons that swept into all corners of Irdia, destroying people and each other. Thus began the great migration of peoples, plunging the world into unprecedented chaos. 
+All the while, the Gate was spewing out new hordes of demons that swept into all corners of Irdia, destroying people and each other. Thus began the great migration of races, plunging the world into unprecedented chaos. 
 
 ## Apocalyptic War ##
 
-The Imperium was now on the brink of disaster. A flood of refugees and incessant demonic attacks forced the Imperials to unite again, this time all of them. Even so, the forces of the Northerners were not enough until the mysterious Silver Order emerged from the shadows and gave the Emperors the blueprints for a steam-powered war machine that could fight back against the demons.
+The Empires was now on the brink of disaster. A flood of refugees and incessant demonic attacks forced the Emperors to unite again, this time all of them. Even so, the forces of the Northerners were not enough until the mysterious Silver Order emerged from the shadows and gave the Emperors the blueprints for a steam-powered war machine that could fight back against the demons.
 
 Mobilizing all resources, in no time the Imperials built nearly a hundred of these mechanical monsters. Loading them with fuel, shells, and soldiers, they began the great march south to destroy the demonic Gate. 
 
-Thick armor protected the soldiers from the blows and stares of the demons. Powerful guns and machine guns weeded out their hordes. Paving the way, the machines exterminated one alien tribe after another until they reached the former capital of the Kingdom. A barrage of a hundred large-caliber guns destroyed the Gate and stopped the flow of demons. And so began the Age of Machines. 
+Thick armor protected the soldiers from the blows and stares of the demons. Powerful canons and machine guns weeded out their hordes. Paving the way, the machines exterminated one alien tribe after another until they reached the former capital of the Tsardom. A barrage of a hundred large-caliber guns destroyed the Gate and stopped the flow of demons. And so began the Age of Machines. 
 
 ## The Birth of a New World ##
 
-It took several more years before the Imperial Machines drove the demons back to the fringes of the Great Continent. Then came the long-awaited peace. The Empires were united as never before. They declared eternal peace and lasting alliances that would lead a victorious humanity to prosperity. Their subjects hoped that in the Machine Age there would be no more war and inequality. People saw victory in the apocalyptic war as the last chance given by God to build paradise on earth. 
+It took several more years before the Imperial Machines drove the demons back to the fringes of the Great Continent. Then came the long-awaited peace. The Empires were united as never before. They declared eternal peace and lasting alliances that would lead a victorious humanity to prosperity. Their subjects hoped that in the Age of Machines there would be no more war and inequality. People saw victory in the apocalyptic war as the last chance given by God to build paradise on earth. 
 
 For the first decades after the victory, that was the case. But then, through the slogans and the atmosphere of the new world, the old problems began to break through.
 
@@ -44,7 +44,7 @@ The apocalyptic war had drained imperial resources. The burden of rebuilding the
 
 ## Machine Age ##
 
-In 1888, the first war between the Empires over the mines in the Estmark Hills took place. Many believe that this is the date when the Machine Age began.
+In 1888, the first war between the Empires over the mines in the Estmark Hills took place. Many believe that this is the date when the Age of Machines began.
 
 The Imperial military quickly realized that steam-powered machines could destroy enemy soldiers as effectively as demons. Soon enough, engineers created many smaller, but equally deadly fighting machines. The machines filled the land, the ocean, and even the heavens, and instead of defense began to bring death to people.
 
