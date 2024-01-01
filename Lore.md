@@ -42,7 +42,7 @@ For the first decades after the victory, that was the case. But then, through th
 
 The apocalyptic war had drained imperial resources. The burden of rebuilding the economy and revitalizing the lands devastated by war fell lightly on the shoulders of the common people, for the emperors did not see fit to limit their personal expenditures. Empires needed new sources of raw materials and markets. According to the post-war treaty, Irdia was divided into spheres of influence, but not all Emperors were in agreement with the role assigned to them. The desire to remake the world to their liking filled their hearts, and the horrors of war, which for many rulers were just grandfatherly tales, no longer kept them from using the army. 
 
-## Machine Age ##
+## Age of Machines ##
 
 In 1888, the first war between the Empires over the mines in the Estmark Hills took place. Many believe that this is the date when the Age of Machines began.
 
